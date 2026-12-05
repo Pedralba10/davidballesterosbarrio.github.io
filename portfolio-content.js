@@ -227,6 +227,12 @@ function hashFromQuery(input) {
 
 function updateCvLinks(filePath) {
 	const links = document.querySelectorAll("[data-cms-cv]");
+	for (const link of links) {
+		link.hidden = true;
+		link.style.display = "none";
+		link.removeAttribute("download");
+		link.removeAttribute("href");
+	}
 	if (!filePath) {
 		return;
 	}

@@ -888,3 +888,12 @@ h1 span {
 		print-color-adjust: exact;
 	}
 }
+
+/* Refinamiento visual y accesibilidad */
+:root { --teal: #08776f; --muted: #53647b; }
+.hero { min-height: 0; gap: clamp(24px, 5vw, 64px); padding-block: 64px; }
+.hero h1 { font-size: clamp(42px, 5.5vw, 70px); line-height: 1.06; }
+.project-link { display: inline-block; margin-top: 12px; color: var(--teal); font-weight: 700; text-underline-offset: 4px; }
+.skill-card > p { color: var(--muted); }
+.site-nav { flex-wrap: wrap; }
+@media (max-width: 420px) { .site-nav--home a:nth-child(1), .site-nav--home a:nth-child(2) { display: inline; } .site-nav--home { justify-content: flex-start; } }

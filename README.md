@@ -1,4 +1,19 @@
-# davidballesterosbarrio.github.io
+# Portfolio profesional · David Ballesteros Barrio
+
+Portfolio de un desarrollador Java Backend Junior, Técnico Superior en DAM y estudiante de DAW pendiente del proyecto final.
+
+**[Visitar portfolio](https://pedralba10.github.io/davidballesterosbarrio.github.io/)** · [LinkedIn](https://www.linkedin.com/in/david-ballesteros-barrio-68a645287) · [Guardian del Fuego en Google Play](https://play.google.com/store/apps/details?id=com.app.puestos)
+
+## Sobre el proyecto
+
+Sitio responsive con cuatro páginas: inicio, experiencia, formación y perfil personal. El contenido se centraliza en JSON y se puede editar mediante TinaCMS.
+
+- HTML5, CSS3 y JavaScript.
+- TinaCMS para gestión de contenidos.
+- GitHub Actions y GitHub Pages para compilación y publicación.
+- Enlaces de contacto y descarga del CV.
+
+## Configuración técnica
 
 ## TinaCMS
 
